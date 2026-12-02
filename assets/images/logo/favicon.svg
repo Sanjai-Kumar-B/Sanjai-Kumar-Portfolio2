@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff5100"/>
+      <stop offset="100%" stop-color="#ccff00"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="#050a0f"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-opacity="0.45"/>
+  <!-- S monogram -->
+  <path d="M29 19H18.5C15.5 19 13.5 21 13.5 23.8C13.5 26.6 15.5 28.4 18.5 28.8L24.5 29.6C27.5 30 29.5 31.8 29.5 34.8C29.5 38.2 26.8 41 22.8 41H13" fill="none" stroke="#ffffff" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- K monogram -->
+  <path d="M36 19V41M49.5 19L37.5 30.2L50 41" fill="none" stroke="#ff5100" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Accent dot -->
+  <circle cx="51" cy="15" r="3" fill="#ccff00"/>
+</svg>

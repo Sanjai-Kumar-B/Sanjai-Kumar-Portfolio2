@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 54" width="280" height="54">
+  <!-- SK Orange/Lime Badge for dark offcanvas -->
+  <rect x="2" y="5" width="44" height="44" rx="11" fill="#141a21" stroke="#ff5100" stroke-width="1.5"/>
+  <path d="M21 17H14.5C12.6 17 11.2 18.2 11.2 19.9C11.2 21.6 12.6 22.7 14.5 23L18.4 23.6C20.3 23.9 21.6 25 21.6 26.8C21.6 28.9 19.8 30.6 17.2 30.6H11" fill="none" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26 17V30.6M34.5 17L26.8 23.8L35 30.6" fill="none" stroke="#ff5100" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="36" cy="14" r="2.3" fill="#ccff00"/>
+  <!-- SANJAI KUMAR Wordmark (White for dark bg) -->
+  <text x="58" y="34" font-family="'Instrument Sans', 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="800" letter-spacing="0.8" fill="#ffffff">SANJAI KUMAR</text>
+</svg>
